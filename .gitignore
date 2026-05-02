@@ -1,0 +1,10 @@
+target/
+*.class
+.settings/
+.classpath
+.project
+.DS_Store
+*.log
+jdk/
+maven/
+*.zip
